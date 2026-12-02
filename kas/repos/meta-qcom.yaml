@@ -1,0 +1,10 @@
+header:
+  version: 14
+
+repos:
+  meta-qcom:
+    url: https://github.com/qualcomm-linux/meta-qcom
+    branch: scarthgap
+    commit: ec80a36bce11d8182b4bb2a6fa0359adfeccde0a
+    layers:
+      .:
