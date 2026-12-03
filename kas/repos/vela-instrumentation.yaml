@@ -14,7 +14,7 @@ repos:
   # parts still needing board-specific work.
   vela-instrumentation:
     url: https://github.com/soccentric-vela/Vela-Instrumentation.git
-    branch: develop
+    branch: master
     path: meta/vela-instrumentation
     layers:
       yocto:

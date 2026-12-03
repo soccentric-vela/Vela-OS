@@ -4,7 +4,7 @@ header:
 repos:
   meta-vela:
     url: https://github.com/soccentric-vela/meta-vela.git
-    branch: develop
+    branch: master
     path: meta/meta-vela
     layers:
       .:
