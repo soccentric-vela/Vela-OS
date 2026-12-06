@@ -10,7 +10,9 @@ header:
     - repos/vela-instrumentation.yaml
 
 distro: poky
-target: vela-image
+target:
+  - vela-image-production
+  - vela-image-ivv
 
 local_conf_header:
   base: |
