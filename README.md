@@ -93,3 +93,12 @@ the configured workflows and keeps those environmental limitations visible.
 Use `make image vela`, `make shell vela`, `make sdk vela`, and `make swu` as
 appropriate. Prerequisites include Docker, GNU Make, `curl`, and `bmaptool` for
 flashing.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
